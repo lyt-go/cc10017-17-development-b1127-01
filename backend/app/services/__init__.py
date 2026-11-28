@@ -20,6 +20,7 @@ from app.services.survey_report import SurveyReportService
 from app.services.quality_check import QualityCheckService
 from app.services.equipment_calib import EquipmentCalibService
 from app.services.data_archive import DataArchiveService
+from app.services.supplement_order import SupplementOrderService
 
 SERVICES: dict[str, BaseModuleService] = {
     "project_register": ProjectRegisterService(),
@@ -40,6 +41,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "quality_check": QualityCheckService(),
     "equipment_calib": EquipmentCalibService(),
     "data_archive": DataArchiveService(),
+    "supplement_order": SupplementOrderService(),
 }
 
 
